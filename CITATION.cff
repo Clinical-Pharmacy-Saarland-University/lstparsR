@@ -4,7 +4,7 @@ type: software
 title: 'lstparsR: Tidy Parsing of ''NONMEM'' Listing Files'
 authors:
 - family-names: 'Heller'
-  given-names: 'Raban'
+  given-names: 'R.'
   affiliation: Ulm University
 - family-names: 'Selzer'
   given-names: 'Dominik'
